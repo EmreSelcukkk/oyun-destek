@@ -1,6 +1,6 @@
 # Oyun destek
 
-Kelime Oltası, Vırak, Kapmaca ve Simit Çevirme oyunlarının destek sayfası.
+Kelime Oltası, Vırak, Kapmaca, Simit Çevirme, Ice Jump ve Kedi Yumağı oyunlarının destek sayfası.
 
 ## Bize ulaş
 
@@ -20,3 +20,5 @@ Sorun ya da önerin mi var? [Buradan yeni bir kayıt aç](https://github.com/Emr
 - [Vırak](virak.md)
 - [Kapmaca](kapmaca.md)
 - [Simit Çevirme](simit-cevirme.md)
+- [Ice Jump](ice-jump.md)
+- [Kedi Yumağı](kedi-yumagi.md)
