@@ -6,7 +6,7 @@ Vırak üyelik istemez. Oyun ilerlemen bize gönderilmez.
 
 ## Reklamlar
 
-Oyunda, yalnızca sen istersen açılan ödüllü reklamlar var. Reklamları Google AdMob gösterir. Kişiselleştirilmemiş reklam isteriz; yine de Google, reklamı göstermek, ölçmek ve kötüye kullanımı önlemek için IP adresi, cihaz tanımlayıcıları, yaklaşık konum, reklam etkileşimi ve tanılama verileri gibi bilgileri işleyebilir. Ayrıntı: [Google gizlilik politikası](https://policies.google.com/privacy?hl=tr).
+Oyunda bölüm aralarında çıkan kısa reklamlar ve yalnızca sen istersen açılan ödüllü reklamlar var. Reklamsız devam satın alınırsa bölüm arası reklamlar kalkar. Reklamları Google AdMob gösterir. Kişiselleştirilmemiş reklam isteriz; yine de Google, reklamı göstermek, ölçmek ve kötüye kullanımı önlemek için IP adresi, cihaz tanımlayıcıları, yaklaşık konum, reklam etkileşimi ve tanılama verileri gibi bilgileri işleyebilir. Ayrıntı: [Google gizlilik politikası](https://policies.google.com/privacy?hl=tr).
 
 ## Satın almalar
 
