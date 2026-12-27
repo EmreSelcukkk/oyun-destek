@@ -1,8 +1,8 @@
-# Ice Jump gizlilik politikası
+# Kule Zıplama gizlilik politikası
 
 Son güncelleme: 26 Aralık 2026
 
-Ice Jump üyelik istemez. Oyun ilerlemen bize gönderilmez.
+Kule Zıplama üyelik istemez. Oyun ilerlemen bize gönderilmez.
 
 ## Reklamlar
 
